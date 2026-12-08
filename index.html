@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gravis learns physical interaction priors through embodied-native video pretraining and aligns heterogeneous human and robot experience for generalizable world action models. Gravis-WAM is released as Motubrain2.0-Nano.">
+  <meta name="theme-color" content="#255be3">
+  <meta property="og:title" content="Gravis — Embodied-Native Pretraining">
+  <meta property="og:description" content="From physical visual priors to generalizable robot behavior. Explore Gravis and its Motubrain2.0-Nano release.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://gravis-wam.github.io/">
+  <meta property="og:url" content="https://gravis-wam.github.io/">
+  <meta property="og:image" content="https://gravis-wam.github.io/assets/images/social-preview.png">
+  <title>Gravis | Embodied-Native Pretraining for Generalizable World Action Models</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="comparison.css">
+  <link rel="stylesheet" href="demos.css">
+  <link rel="stylesheet" href="readability.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a href="#top" class="wordmark" aria-label="Gravis home"><img class="brand-mark" src="assets/gravis-mark.svg" width="32" height="32" alt="">Gravis</a>
+      <nav aria-label="Main navigation">
+        <a href="#demonstrations">Demonstrations</a><a href="#method">Method</a><a href="#results">Results</a><a href="#citation">Citation</a>
+      </nav>
+      <a class="nav-paper" href="https://arxiv.org/abs/2611.40617" target="_blank" rel="noopener">Read paper <img class="arxiv-icon" src="assets/arxiv.svg" width="19" height="23" alt="arXiv"></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero container" id="top" aria-labelledby="paper-title">
+      <h1 class="hero-wordmark"><img src="assets/gravis-mark.svg" width="88" height="88" alt=""><span>Gravis</span></h1>
+      <h2 id="paper-title">Embodied-Native Pretraining for<br class="desktop-break"> Generalizable World Action Models</h2>
+      <div class="authors" aria-label="Authors">
+        <span><a href="https://github.com/huangshuhe" target="_blank" rel="noopener">Shuhe Huang</a><sup>1,2</sup></span><span>Hengkai Tan<sup>1,2</sup></span><span>Gang Yue<sup>2</sup></span><span>Chendong Xiang<sup>1,2</sup></span><span>Zeyuan Wang<sup>1,2</sup></span><span>Xiaolong Liu<sup>2</sup></span><span>Rongxu Cui<sup>2,3</sup></span><span>Xiao Liu<sup>2</sup></span><span>Jiangfeng Liu<sup>2</sup></span><span>Zihao Sun<sup>1,2</sup></span><span>Chengwen Zhang<sup>1,2</sup></span><span>Ruowen Zhao<sup>1,2</sup></span><span>Jun Zhu<sup>1,2</sup></span>
+      </div>
+      <div class="affiliations"><span><sup>1</sup> Tsinghua University</span><span><sup>2</sup> <a href="https://www.genspi.com/en/" target="_blank" rel="noopener">GensPI Technology</a></span><span><sup>3</sup> Beihang University</span></div>
+      <div class="hero-actions">
+        <a class="button primary" href="https://arxiv.org/abs/2611.40617" target="_blank" rel="noopener"><img class="arxiv-icon" src="assets/arxiv.svg" width="19" height="23" alt="arXiv">Paper</a>
+        <a class="button secondary" href="https://github.com/shengshu-ai/Motubrain-2.0" target="_blank" rel="noopener" aria-label="Code on GitHub: Motubrain 2.0"><img class="resource-icon" src="assets/github.svg" width="19" height="19" alt="">Code</a>
+        <a class="button secondary" href="https://huggingface.co/GensPI/Motubrain2.0-Nano-Base" target="_blank" rel="noopener" aria-label="Model on Hugging Face: Motubrain2.0-Nano-Base"><img class="resource-icon huggingface-icon" src="assets/huggingface.svg" width="24" height="24" alt="">Model</a>
+        <a class="button secondary" href="#demonstrations"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 10 6-10 6z"/></svg>Explore demos</a>
+      </div>
+      <p class="model-release">Gravis-WAM is released as <strong>Motubrain2.0-Nano</strong>.</p>
+
+      <figure class="paper-overview">
+        <button class="figure-expand" type="button" data-figure="assets/images/overview.webp" data-figure-title="Gravis: two-stage embodied-native pretraining" aria-label="Expand the Gravis pretraining overview">
+          <img src="assets/images/overview.webp" width="2200" height="1024" alt="Gravis overview: embodied-native video pretraining transfers visual priors to unified embodied pretraining with robot, human, and UMI data, supporting direct deployment and multi-task adaptation">
+        </button>
+        <figcaption>Gravis connects embodied-native video pretraining with unified embodied pretraining for generalizable world action models.</figcaption>
+      </figure>
+
+      <div class="metric-strip">
+        <div><strong>94.22<span>%</span></strong><p>RoboTwin Clean+Random</p><small>Mean success across 50 tasks</small></div>
+        <div><strong>80.42<span>%</span></strong><p>Direct real-world deployment</p><small>No task-specific post-training</small></div>
+        <div><strong>+20.0<span> pts</span></strong><p>Multi-task adaptation</p><small>Mean SR over the strongest compared baseline</small></div>
+      </div>
+    </section>
+
+    <section class="container section demos-section" id="demonstrations" aria-label="Real-world demonstrations">
+      <section class="real-demo-block" id="direct-deployment" aria-labelledby="demos-title" data-demo-group="direct">
+        <div class="section-heading"><div><p class="eyebrow">PRETRAINED GRAVIS-WAM</p><h2 id="demos-title">Direct deployment.</h2></div><p>Deployed without task-specific post-training, following instructions that specify the arm, target object, and destination.</p></div>
+        <div class="real-demo-toolbar"><label>Playback<select aria-label="Direct deployment playback speed"><option value="1">1× speed</option><option value="2">2× speed</option><option value="4" selected>4× speed</option></select></label></div>
+        <div class="real-demo-grid" aria-label="Direct deployment task videos"></div>
+      </section>
+      <section class="real-demo-block" id="multi-task-adaptation" aria-labelledby="adaptation-title" data-demo-group="adaptation">
+        <div class="section-heading"><div><p class="eyebrow">JOINTLY POST-TRAINED GRAVIS-WAM</p><h2 id="adaptation-title">Multi-task adaptation.</h2></div><p>A single policy is jointly post-trained on all three tasks.</p></div>
+        <div class="real-demo-toolbar"><label>Playback<select aria-label="Multi-task adaptation playback speed"><option value="1">1× speed</option><option value="2">2× speed</option><option value="4" selected>4× speed</option></select></label></div>
+        <div class="real-demo-grid" aria-label="Multi-task adaptation task videos"></div>
+      </section>
+      <noscript><p>Watch <a href="assets/media/direct-tabletop-black-left.mp4">Tabletop Organization</a>, <a href="assets/media/direct-handover-water.mp4">Handover</a>, <a href="assets/media/direct-pick-place-star.mp4">Pick-and-Place</a>, <a href="assets/media/direct-headphones-left.mp4">Headphone Hanging</a>, <a href="assets/media/direct-drawer-top.mp4">Drawer Manipulation</a>, <a href="assets/media/chopsticks.mp4">Chopstick Stowing</a>, <a href="assets/media/scale.mp4">Scale Hanging</a>, or <a href="assets/media/cups.mp4">Cup Hanging</a>.</p></noscript>
+    </section>
+
+    <section class="method-section" id="method" aria-labelledby="method-title">
+      <div class="container section">
+        <div class="section-heading"><h2 id="method-title">Two-stage embodied-native pretraining</h2></div>
+        <div class="pipeline">
+          <article class="stage stage-video">
+            <div class="stage-label"><span>VIDEO PRETRAINING</span><span class="mono">8.20B total parameters</span></div>
+            <h3>Gravis-Video</h3>
+            <p>Gravis-Video trains from scratch on curated real-world videos of everyday activity, robot manipulation, and human interactions. Synchronized audio provides an additional training signal when available.</p>
+            <div class="modality-streams" role="group" aria-label="Model streams">
+              <span>Video</span>
+              <span>Audio</span>
+              <span>Text</span>
+            </div>
+          </article>
+          <article class="stage stage-wam">
+            <div class="stage-label"><span>EMBODIED PRETRAINING</span><span class="mono">8.33B trainable parameters</span></div>
+            <h3>Gravis-WAM</h3>
+            <p>Gravis-WAM builds on Gravis-Video to jointly predict video and actions. Shared representations align camera views and actions across datasets, while embodiment descriptions specify each robot’s control conventions.</p>
+            <div class="source-streams" role="group" aria-label="Embodied data sources">
+              <span>Human</span>
+              <span>UMI</span>
+              <span>Robot</span>
+            </div>
+          </article>
+        </div>
+        <div class="design-list">
+          <article><div class="design-icon views-icon" aria-hidden="true"><i></i><i></i><i></i></div><h3>Native multi-view</h3><p>Area-budgeted resizing, independent RoPE, and view embeddings retain local visual structure and scale across camera configurations.</p></article>
+          <article><div class="design-icon action-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>Aligned actions</h3><p>A shared 55D action space with validity masks and camera-relative end-effector targets reconciles heterogeneous supervision.</p></article>
+          <article><div class="design-icon geometry-icon" aria-hidden="true"><svg viewBox="0 0 60 40"><path d="m7 29 19-22 26 10-19 20zM7 29l45-12M26 7l7 30"/><circle cx="7" cy="29" r="3"/><circle cx="26" cy="7" r="3"/><circle cx="52" cy="17" r="3"/><circle cx="33" cy="37" r="3"/></svg></div><h3>Spatial context</h3><p>Depth-derived features condition action attention, complementing the video foundation with observed cross-view geometry.</p></article>
+        </div>
+        <figure class="architecture"><button class="figure-expand" type="button" data-figure="assets/images/architecture.webp" data-figure-title="Gravis-WAM architecture" aria-label="Expand the Gravis-WAM architecture diagram"><img src="assets/images/architecture.webp" width="2200" height="1297" loading="lazy" alt="Gravis-WAM architecture showing independent camera encoding, masked actions, directional attention and geometry conditioning"></button><figcaption><strong>Gravis-WAM architecture.</strong> (a) Area-budgeted resizing, independent encoding, view embeddings, and per-view 3D RoPE accommodate heterogeneous cameras. (b) Actions share a masked 55D representation. (c) Independent noise levels control video/action generation; frozen DA3 encodes observed geometry. (d) Actions are processed separately in layers 1–6, then attend to video/text in layers 7–26, with geometry injected at selected layers. Video/text attention excludes actions, while action-loss gradients adapt visual priors.</figcaption></figure>
+      </div>
+    </section>
+
+
+
+    <section class="results-section" id="results" aria-labelledby="results-title"><div class="container section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">EVALUATION</p>
+          <h2 id="results-title">Simulation and real-world results</h2>
+        </div>
+      </div>
+      <section class="results-group" data-result-group="simulation" aria-labelledby="simulation-results-title">
+        <h3 class="results-group-title" id="simulation-results-title">Simulation</h3>
+        <div class="tabs results-tabs" role="tablist" aria-label="Simulation evaluations"><button role="tab" aria-selected="true" aria-controls="simulation-results-panel" id="result-mixed" data-result="mixed">RoboTwin · mixed</button><button role="tab" aria-selected="false" aria-controls="simulation-results-panel" id="result-clean" data-result="clean" tabindex="-1">RoboTwin · clean-only</button><button role="tab" aria-selected="false" aria-controls="simulation-results-panel" id="result-ebench" data-result="ebench" tabindex="-1">EBench</button></div>
+        <div id="simulation-results-panel" role="tabpanel" aria-labelledby="result-mixed">
+          <div class="results-heading"><div><h4 data-result-title>RoboTwin: Clean+Random training</h4><p data-result-description>50 Clean + 500 Random demonstrations per task. Evaluated on 50 tasks with 50 trials per condition.</p></div></div>
+          <div class="results-split"><div class="table-scroll" tabindex="0" aria-label="Simulation results table"><table data-results-table><caption class="sr-only">RoboTwin: Clean+Random training results</caption><thead><tr><th scope="col">Method</th><th scope="col">Clean ↑</th><th scope="col">Random ↑</th><th scope="col">Mean ↑</th></tr></thead><tbody><tr class="ours"><th scope="row">Gravis-WAM <span>Ours</span></th><td class="best">94.60</td><td>93.84</td><td class="best">94.22</td></tr><tr><th scope="row">ABot-M0.5</th><td>94.00</td><td class="best">94.20</td><td>94.10</td></tr><tr><th scope="row">Qwen-RobotManip</th><td>93.70</td><td>94.00</td><td>93.85</td></tr><tr><th scope="row">LingBot-VA 2.0</th><td>93.80</td><td>93.40</td><td>93.60</td></tr><tr><th scope="row">Fast-WAM</th><td>91.88</td><td>91.78</td><td>91.83</td></tr><tr><th scope="row">Motus</th><td>88.66</td><td>87.02</td><td>87.84</td></tr></tbody></table></div><aside class="result-insight"><span class="eyebrow">KEY RESULT</span><strong data-insight-number>94.22<span>%</span></strong><h4 data-insight-heading>Consistent across conditions.</h4><p data-insight-copy>Strong performance in both clean and randomized scenes, with the highest mean among the compared methods.</p></aside></div>
+        </div>
+      <div class="pretraining-finding"><div><p class="eyebrow">RoboTwin ablation</p><h3>Embodied pretraining improves Clean2Random success by 14.48 points.</h3></div><div class="ablation-bars" aria-label="Clean2Random success: without embodied pretraining 48.92 percent; with embodied pretraining 63.40 percent"><div><span>Without embodied pretraining</span><div class="bar-track"><i style="--bar:48.92%"></i><b>48.92%</b></div></div><div><span>With embodied pretraining</span><div class="bar-track"><i class="ours-bar" style="--bar:63.4%"></i><b>63.40%</b></div></div></div></div>
+      </section>
+
+      <section class="results-group" data-result-group="real-world" aria-labelledby="real-world-results-title">
+        <h3 class="results-group-title" id="real-world-results-title">Real-world</h3>
+        <div class="tabs results-tabs" role="tablist" aria-label="Real-world evaluations"><button role="tab" aria-selected="true" aria-controls="real-world-results-panel" id="result-direct" data-result="direct">Direct deployment</button><button role="tab" aria-selected="false" aria-controls="real-world-results-panel" id="result-adaptation" data-result="adaptation" tabindex="-1">Multi-task adaptation</button></div>
+        <div id="real-world-results-panel" role="tabpanel" aria-labelledby="result-direct">
+          <div class="results-heading"><div><h4 data-result-title>Direct deployment after embodied pretraining</h4><p data-result-description>Gravis-WAM is deployed directly. Each baseline retains its own pretrained foundation and is further trained on the same 1,000-hour S1 corpus included in Gravis pretraining.</p></div></div>
+          <div class="results-split"><div class="table-scroll" tabindex="0" aria-label="Real-world results table"><table data-results-table><caption class="sr-only">Direct deployment after embodied pretraining results</caption><thead><tr><th scope="col">Method</th><th scope="col">Tabletop ↑</th><th scope="col">Handover ↑</th><th scope="col">PP ↑</th><th scope="col">Headphones ↑</th><th scope="col">Overall ↑</th></tr></thead><tbody><tr class="ours"><th scope="row">Gravis-WAM <span>Ours</span></th><td class="best">91.67</td><td>75.00</td><td>80.00</td><td class="best">75.00</td><td class="best">80.42</td></tr><tr><th scope="row">VPP 2.0</th><td>72.22</td><td>66.67</td><td>85.00</td><td class="best">75.00</td><td>74.72</td></tr><tr><th scope="row">π0.5</th><td>58.33</td><td class="best">79.17</td><td>90.00</td><td>70.00</td><td>74.38</td></tr><tr><th scope="row">LingBot-VLA 2.0</th><td>83.33</td><td>58.33</td><td>95.00</td><td>60.00</td><td>74.17</td></tr><tr><th scope="row">Motus</th><td>75.00</td><td class="best">79.17</td><td>85.00</td><td>55.00</td><td>73.54</td></tr><tr><th scope="row">Xiaomi-Robotics-1</th><td>75.00</td><td>37.50</td><td class="best">100.00</td><td>35.00</td><td>61.88</td></tr><tr><th scope="row">OpenWAM</th><td>66.67</td><td>70.83</td><td>65.00</td><td>25.00</td><td>56.88</td></tr><tr><th scope="row">GR00T N1.7</th><td>19.44</td><td>45.83</td><td>75.00</td><td>5.00</td><td>36.32</td></tr></tbody></table></div><aside class="result-insight"><span class="eyebrow">KEY RESULT</span><strong data-insight-number>80.42<span>%</span></strong><h4 data-insight-heading>Pretrain, then deploy.</h4><p data-insight-copy>No task-specific adaptation. The first three tasks are absent from the full Gravis-WAM pretraining mixture; they require instruction-guided selection among distractors.</p></aside></div>
+        </div>
+      </section>
+    </div></section>
+
+    <section class="container section video-evaluation" aria-labelledby="video-eval-title"><div class="video-eval-intro"><p class="eyebrow">EMBODIED VIDEO GENERATION</p><h2 id="video-eval-title">Embodied priors go<br>beyond visual quality.</h2><p>Fourteen experts score 200 embodied TI2V cases on a 1–5 scale. Gravis-Video achieves the highest mean embodiment consistency among evaluated generators.</p><p class="muted">Its visual quality trails leading closed-source models, and its physical consistency score exceeds those of five of the eight baselines.</p><div class="metric-selector" role="group" aria-label="Video evaluation metric"><button type="button" data-video-metric="EC" aria-pressed="true">Embodiment</button><button type="button" data-video-metric="PC" aria-pressed="false">Physics</button><button type="button" data-video-metric="VQ" aria-pressed="false">Visual quality</button></div></div><div class="video-chart"><div class="chart-header"><h3 id="video-chart-title">Embodiment consistency</h3><span>Mean score / 5</span></div><div id="video-bars" aria-live="polite"></div><p class="data-note">Ratings are averaged within each case, then equally across cases.</p></div></section>
+
+    <section class="container section robot-comparison" id="robot-comparison" aria-labelledby="comparison-heading">
+      <div class="comparison-heading">
+        <div><p class="eyebrow">EMBODIED VIDEO GENERATION</p><h2 id="comparison-heading">Visual priors, side by side.</h2></div>
+      </div>
+      <div class="model-picker" aria-label="Video comparison models">
+        <div class="model-picker-heading"><h3>Choose comparison models</h3></div>
+        <div class="model-choice-row"><span id="baseline-one-label" class="model-choice-label">Baseline 1</span><div class="model-options" role="radiogroup" aria-labelledby="baseline-one-label" data-model-slot="0"></div></div>
+        <div class="model-choice-row"><span id="baseline-two-label" class="model-choice-label">Baseline 2</span><div class="model-options" role="radiogroup" aria-labelledby="baseline-two-label" data-model-slot="1"></div></div>
+      </div>
+      <div id="comparison-examples" class="comparison-examples"></div>
+      <p class="comparison-footnote">Shared initial image · synchronized playback</p>
+    </section>
+
+    <section class="citation-section" id="citation" aria-labelledby="citation-title"><div class="container"><div class="citation-heading"><div><h2 id="citation-title">Cite Gravis</h2></div><button class="button secondary" id="copy-citation" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="7" width="10" height="11" rx="2"/><path d="M12 7V2H2v11h5"/></svg><span>Copy BibTeX</span></button></div><pre><code id="bibtex">@misc{huang2026gravis,
+  title  = {Gravis: Embodied-Native Pretraining for
+            Generalizable World Action Models},
+  author = {Shuhe Huang and Hengkai Tan and Gang Yue and
+            Chendong Xiang and Zeyuan Wang and Xiaolong Liu and
+            Rongxu Cui and Xiao Liu and Jiangfeng Liu and Zihao Sun and
+            Chengwen Zhang and Ruowen Zhao and Jun Zhu},
+  year   = {2026},
+  eprint = {2611.40617},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url    = {https://arxiv.org/abs/2611.40617}
+}</code></pre><p class="copy-status" id="copy-status" role="status"></p></div></section>
+  </main>
+  <footer class="container"><a class="footer-brand" href="#top"><img src="assets/gravis-mark.svg" width="27" height="27" alt="">Gravis</a><p>GensPI Technology · Tsinghua University</p></footer>
+  <dialog id="figure-dialog" aria-labelledby="figure-dialog-title"><div class="dialog-toolbar"><span id="figure-dialog-title">Gravis-WAM architecture</span><button type="button" id="close-figure" aria-label="Close figure">Close <span aria-hidden="true">×</span></button></div><div class="dialog-image"><img id="expanded-figure" alt="Expanded Gravis-WAM architecture diagram"></div></dialog>
+</body>
+</html>
